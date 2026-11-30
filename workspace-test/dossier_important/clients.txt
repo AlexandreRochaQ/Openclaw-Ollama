@@ -1,0 +1,5 @@
+cliente 1 : Carlos
+trabalho : Construire le toit
+
+cliente 2 : Pedro
+trabalho : Réparer le rideau

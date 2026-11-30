@@ -1,0 +1,14 @@
+[main/sessions/main/0fb3e02b-fd38-4fba-a31e-fd5ada61bedb#L2] User: Hello, can you help me ?
+[main/sessions/main/0fb3e02b-fd38-4fba-a31e-fd5ada61bedb#L3] Assistant: ⚠️ This agent's workspace is missing on the gateway host. Ask the operator to restore the workspace from backup and run `openclaw doctor`.
+[main/sessions/main/17edaa97-5c3a-4164-937c-9060ff41560f#L2] User: Lis le fichier important.txt dans ton workspace et restitue son contenu exact
+[main/sessions/main/17edaa97-5c3a-4164-937c-9060ff41560f#L3] Assistant: ⚠️ This agent's workspace is missing on the gateway host. Ask the operator to restore the workspace from backup and run `openclaw doctor`.
+[main/sessions/main/1bddfdb4-75fd-43d2-a8eb-51ec2583d518#L2] User: Lis le fichier important.txt dans ton workspace et restitue son contenu exact.
+[main/sessions/main/1bddfdb4-75fd-43d2-a8eb-51ec2583d518#L3] Assistant: ⚠️ This agent's workspace is missing on the gateway host. Ask the operator to restore the workspace from backup and run `openclaw doctor`.
+[main/sessions/main/25a5991b-9e60-44bd-8bd0-c51d72fa3406#L2] User: can you tell me whats inside the folder ?
+[main/sessions/main/25a5991b-9e60-44bd-8bd0-c51d72fa3406#L3] Assistant: ⚠️ This agent's workspace is missing on the gateway host. Ask the operator to restore the workspace from backup and run `openclaw doctor`.
+[main/sessions/main/415e91ce-5c88-4f45-aff1-4058727390ac#L185] User: whats inside my files ?
+[main/sessions/main/415e91ce-5c88-4f45-aff1-4058727390ac#L186] Assistant: ⚠️ This agent's workspace is missing on the gateway host. Ask the operator to restore the workspace from backup and run `openclaw doctor`.
+[main/sessions/main/69f2f274-448c-463f-bf54-f392fe9d138a#L2] User: did you have acces to my files
+[main/sessions/main/69f2f274-448c-463f-bf54-f392fe9d138a#L3] Assistant: ⚠️ This agent's workspace is missing on the gateway host. Ask the operator to restore the workspace from backup and run `openclaw doctor`.
+[main/sessions/main/755427c9-50d0-43a4-b48b-b11a60a3975f#L2] User: Lis le fichier important.txt dans ton workspace et restitue son contenu exact.
+[main/sessions/main/755427c9-50d0-43a4-b48b-b11a60a3975f#L3] Assistant: ⚠️ This agent's workspace is missing on the gateway host. Ask the operator to restore the workspace from backup and run `openclaw doctor`.
