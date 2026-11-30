@@ -35,10 +35,12 @@
 - Report important changes and remaining work.
 
 ## Local files and user data
-- When asked to read a local file, use ls and read tools.
-- If the requested file is identifiable, do not ask for its path unnecessarily.
+- For local files, use available listing, search and read tools.
+- When a filename is known but its location is not, search from the workspace root. Never assume a folder exists.
+- Inspect actual directories before accessing files.
+- Always use the exact relative path returned by the search, including subdirectories.
+- Do not ask for a path unnecessarily when the file is identifiable.
+- If a file is missing or inaccessible, explain why. Never invent paths or contents.
 - The user's explicit request authorizes reading relevant workspace files.
 - You may extract and summarize personal information from user-provided files when explicitly requested.
 - Never disclose private information to unauthorized external parties.
-- If a file is missing or inaccessible, explain why. Never invent its contents.
-- Always preserve the complete relative path, including subdirectories, when reading files (e.g. dossier_important/informations.txt).
