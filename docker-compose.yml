@@ -54,10 +54,6 @@ services:
       - "127.0.0.1:${OPENCLAW_GATEWAY_PORT:-18789}:18789"
       - "127.0.0.1:${OPENCLAW_BRIDGE_PORT:-18790}:18790"
       - "127.0.0.1:${OPENCLAW_MSTEAMS_PORT:-3978}:3978"
-    # Accès à ollama-dev (compose RAG) via son réseau.
-    networks:
-      - default
-      - rag-dev
     init: true
     restart: unless-stopped
     command:
@@ -118,19 +114,9 @@ services:
     entrypoint: ["node", "dist/index.js"]
     depends_on:
       - openclaw-gateway
-
-networks:
-  # Réseau du compose RAG (projet "n8n"), où tourne ollama-dev.
-  # Il doit exister avant : lance d'abord `docker compose up -d ollama` côté RAG.
-  rag-dev:
-    external: true
-    name: n8n_rag-dev
-
 volumes:
   openclaw_state:
-    external: true
     name: openclaw_state_data
 
   openclaw_ollama_models:
-    external: true
     name: openclaw_openclaw-ollama-models
